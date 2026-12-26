@@ -4,7 +4,7 @@ title: AI Management System Scope
 subtitle: What the RepoSentry AI management system covers, what it leaves out, and why.
 version: "0.1"
 status: Draft
-classification: Internal
+classification: Public
 owner: Shaid Hussain
 approver: Shaid Hussain
 issue_date: 26 December 2026
