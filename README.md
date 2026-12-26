@@ -1,4 +1,8 @@
-# RepoSentry AI Management System
+<p align="center">
+  <img src="assets/reposentry-logo.svg" width="96" alt="RepoSentry logo">
+</p>
+
+<h1 align="center">RepoSentry AI Management System</h1>
 
 RepoSentry checks whether a GitHub repository is safe to run locally and safe to contribute to. It uses AI to review code, detect prompt injection aimed at AI coding agents, and propose fixes.
 
