@@ -12,13 +12,14 @@
   @top-left    { font: 400 8pt "Plex Mono"; color: #57534E; }
   @top-right   { font: 600 8pt "Plex Mono"; color: #C2410C; }
   @bottom-left { font: 400 8pt "Plex Mono"; color: #57534E; }
+  @bottom-center { content: "Uncontrolled if printed"; font: 400 7.5pt "Plex Mono"; color: #A8A29E; }
   @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 400 8pt "Plex Mono"; color: #57534E; }
 }
 @page :first {
   margin: 0;
   background: #0C0A09;
   @top-left { content: none; } @top-right { content: none; }
-  @bottom-left { content: none; } @bottom-right { content: none; }
+  @bottom-left { content: none; } @bottom-right { content: none; } @bottom-center { content: none; }
 }
 
 body { font: 400 11pt/1.5 "Plex Sans", Arial, sans-serif; color: #1C1917; margin: 0; }
@@ -54,3 +55,13 @@ td:first-child { font-weight: 600; }
 
 /* Anything not yet confirmed. The build refuses "Approved" while one remains. */
 .confirm { background: #FFEDD5; color: #9A3412; font-weight: 600; padding: 0 1mm; }
+
+/* Contents page */
+.toc { page-break-after: always; }
+.toc-title { font: 700 16pt/1.25 "Plex Sans"; color: #0C0A09; margin: 0 0 4mm 0; padding-bottom: 1.5mm; border-bottom: 1.5pt solid #F97316; }
+.toc ul { list-style: none; padding: 0; margin: 0; page-break-inside: auto; }
+.toc li { margin: 0 0 1.6mm 0; }
+.toc li.toc-h2 { font-weight: 600; margin-top: 3mm; }
+.toc li.toc-h3 { padding-left: 6mm; font-size: 10pt; color: #44403C; }
+.toc a { color: inherit; text-decoration: none; }
+.toc a::after { content: leader(".") target-counter(attr(href), page); font: 400 9pt "Plex Mono"; color: #57534E; }
