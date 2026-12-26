@@ -29,34 +29,9 @@ One document per clause of ISO/IEC 42001. Each stays in Draft until the owner ap
 ## How it is run
 
 - Facts about the live service are verified before they are written down.
-- Every change goes through a pull request. The owner approves a document by merging it at version 1.0.
+- Every change goes through a pull request. A document is approved when the owner raises it to version 1.0.
 - Internal audits are carried out by an independent peer reviewer.
+- Documents are written offline and published here as PDFs, filed by the clause or control they answer.
 - Secrets, infrastructure details and security weaknesses are never published. The risk register is kept privately.
-
-## Repository layout
-
-```text
-evidence/    Published documents as PDFs, filed by clause and control
-brand/       Stylesheet and IBM Plex fonts
-build.py     Builds a branded PDF from a Word master
-```
-
-Word masters are kept offline. Only the generated PDFs are published.
-
-## Building a PDF
-
-Requires Python 3 and WeasyPrint.
-
-```bash
-python3 -m venv .venv && source .venv/bin/activate
-pip install markdown pyyaml python-docx
-python build.py path/to/document.docx
-```
-
-The build stops if the document control table is incomplete, and will not produce an Approved document while any item is still awaiting confirmation.
-
-## Licence
-
-Fonts: IBM Plex Sans and IBM Plex Mono, under the SIL Open Font License (see `brand/fonts/`).
 
 Maintained by Shaid Hussain.
