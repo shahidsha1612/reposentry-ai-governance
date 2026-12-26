@@ -10,29 +10,32 @@ It never contains secrets, keys, passwords, server details, personal data or des
 
 ## How it works
 
-- Each document is a Markdown file in `docs/`. The Markdown is the master copy.
-- `build.py` turns a document into a branded PDF in `out/`, which is not stored in git.
-- The build stops if a document's control block is incomplete. It also refuses to build a document marked Approved while anything is still waiting to be confirmed.
+- Each document is written in Word. The Word master is kept offline and never stored here.
+- `build.py` turns a Word master into a branded PDF. Only the PDFs are published, in `docs/`.
+- The build stops if a document's control table is incomplete. It also refuses to build a document marked Approved while anything is still waiting to be confirmed.
 - Every change is made through a pull request that says what changed and why. This gives a record of versions and approvals.
 
 ## Documents
 
-The numbering is our own. The standard does not require it.
+Each document is named after the ISO/IEC 42001 clause it answers, for example `AIMS_4.3`.
 
 | ID | Document | Status |
 | --- | --- | --- |
-| AIMS-01 | AI Management System Scope | Draft |
-| AIMS-02 | AI System Inventory | Planned |
-| AIMS-03 | AI Policy | Planned |
-| AIMS-04 | Roles and Responsibilities | Planned |
-| AIMS-05 | AI Risk Assessment Method | Planned |
-| AIMS-06 | AI Risk Register and Treatment Plan | Kept privately |
-| AIMS-07 | AI System Impact Assessment | Planned |
-| AIMS-08 | Legal and Regulatory Register | Planned |
-| AIMS-09 | Statement of Applicability | Planned |
-| AIMS-10 | AI Objectives and Monitoring Plan | Planned |
-| AIMS-11 | AI Incident and Change Procedure | Planned |
-| AIMS-12 | Internal Audit and Management Review | Planned |
+| AIMS_4.1 | Understanding the organisation and its context | Draft |
+| AIMS_4.2 | Understanding the needs and expectations of interested parties | Draft |
+| AIMS_4.3 | Determining the scope of the AI management system | Draft |
+| AIMS_4.3a | AI system inventory | Planned |
+| AIMS_5.2 | AI policy | Planned |
+| AIMS_5.3 | Roles, responsibilities and authorities | Planned |
+| AIMS_6.1.2 | AI risk assessment method | Planned |
+| AIMS_6.1.3 | Statement of Applicability | Planned |
+| AIMS_6.1.4 | AI system impact assessment | Planned |
+| AIMS_6.2 | AI objectives | Planned |
+| AIMS_8.2 | AI risk register and treatment plan | Kept privately |
+| AIMS_9.1 | Monitoring and measuring | Planned |
+| AIMS_9.2 | Internal audit programme | Planned |
+| AIMS_9.3 | Management review | Planned |
+| AIMS_10.2 | Incident, nonconformity and change procedure | Planned |
 
 ## Build a PDF
 
@@ -40,8 +43,8 @@ Needs Python 3 and WeasyPrint.
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
-pip install markdown pyyaml
-python build.py docs/AIMS-01-scope.md
+pip install markdown pyyaml python-docx
+python build.py path/to/AIMS_4.3_Determining_the_scope_of_the_AI_management_system.docx
 ```
 
 ## Fonts
