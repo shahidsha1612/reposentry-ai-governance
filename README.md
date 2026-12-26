@@ -11,7 +11,8 @@ It never contains secrets, keys, passwords, server details, personal data or des
 ## How it works
 
 - Each document is written in Word. The Word master is kept offline and never stored here.
-- `build.py` turns a Word master into a branded PDF. Only the PDFs are published, in `docs/`.
+- `build.py` turns a Word master into a branded PDF. Only PDFs are published.
+- Each finished document is filed as a PDF in `evidence/`, in the folder for the clause or control it answers. For example, clause 4 documents are in `evidence/clauses/4_context_of_the_organisation/`.
 - The build stops if a document's control table is incomplete. It also refuses to build a document marked Approved while anything is still waiting to be confirmed.
 - Every change is made through a pull request that says what changed and why. This gives a record of versions and approvals.
 
