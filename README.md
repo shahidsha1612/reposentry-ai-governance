@@ -17,7 +17,7 @@ One document per clause of ISO/IEC 42001. Each stays in Draft until the owner ap
 | 4.1 | [Understanding the organisation and its context](evidence/clauses/4_context_of_the_organisation/AIMS_4.1_Understanding_the_organisation_and_its_context.pdf) | Draft |
 | 4.2 | [Understanding the needs and expectations of interested parties](evidence/clauses/4_context_of_the_organisation/AIMS_4.2_Understanding_the_needs_and_expectations_of_interested_parties.pdf) | Draft |
 | 4.3 | [Determining the scope of the AI management system](evidence/clauses/4_context_of_the_organisation/AIMS_4.3_Determining_the_scope_of_the_AI_management_system.pdf) | Draft |
-| 4.3a | AI system inventory | Planned |
+| 4.3a | [AI system inventory](evidence/clauses/4_context_of_the_organisation/AIMS_4.3a_AI_System_Inventory.pdf) | Draft |
 | 5.2 | AI policy | Planned |
 | 5.3 | Roles, responsibilities and authorities | Planned |
 | 6.1.2 | AI risk assessment method | Planned |
